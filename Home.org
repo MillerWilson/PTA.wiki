@@ -1,0 +1,10 @@
+
+* MWC Practice Test Application
+** Introduction
+*** 1.1 Purpose of the wiki
+This wikidescribes the specific functionality of the MillerWilson’s (MWC) Practice Test Application (PTA). The system is currently unavailable on a handheld mobile device. The mobile and fixed network methods of data collection are outside the scope of this system.
+*** 2 General Description
+*** 2.1 Functions and Purpose
+The PTA is used to help perspective test takers prepare for a whole host tests prior to taking it.
+In the PTA, a user’s personal mobile device is used to provide portability and convince. The application is only available to those users who have purchased a test voucher via the MWC website and may not be shared with any persons or organizations. The PTA provides a comprehensive list of test questions aimed at each specific test or category.
+
